@@ -1,5 +1,6 @@
 ---
 documento: ZenithCode OS — Versão Técnica
+versao: V6.10
 publico: engenheiro, arquiteto, par técnico
 foco: arquitetura, os princípios, os mecanismos reais
 autor: Gustavo Vianna
@@ -32,15 +33,15 @@ E três categorias de vocabulário: **Lei** (não muda sem nova versão) · **Su
 | P-02 | Segurança é gate, identidade é perímetro, auditoria imutável | Zero-Trust sidecar (ABAC/RBAC), logs WORM, SAST/DAST no commit |
 | P-03 | Domínio soberano, dependência pra dentro, periferia substituível | Clean Arch + Hexagonal + DDD, enforcement por AST; cripto como periferia (migração + recertificação, anti-vendor-lock-in) |
 | P-04 | Dado por contrato; verdade/treino/interface não se contaminam | Data Mesh + contrato declarativo; Triplo Plano (Truth/Intelligence/HUD); crypto-shredding p/ LGPD |
-| P-05 | Confiabilidade tem orçamento; falha se contém em escada | Error Budget (SLO) com autoridade sobre roadmap; contenção Imposto→Throttling→Read-Only (nunca rollback cego) |
+| P-05 | Confiabilidade tem orçamento; falha se contém em escada | Error Budget (SLO) com autoridade sobre roadmap; contenção Limitação→Throttling→Read-Only (nunca rollback cego) |
 | P-06 | Arquitetura e finanças leem o mesmo número | ledger de unit economics (TDABC por telemetria); 3 moedas não-conversíveis (liquidez/confiabilidade/reputação) |
 | P-07 | Decisão estrutural passa por auditor humano antes do capital | conselho de validação adversarial; rigor proporcional ao blast radius |
 | P-08 | Dívida humana se mede como técnica; senioridade por evidência | carga cognitiva como métrica de engenharia; clearance por prova prática |
 | P-09 | Mede-se o artefato, nunca a pessoa; o dado conserta, não pune | telemetria sobre artefato/fricção agregada; proibição de vigilância individual; devido processo de contestação |
 | P-10 | Sucesso é mover a métrica; o que não move entra em revisão humana | North Star por feature; descontinuação por decisão humana auditada (não automática) |
-| P-11 | Nada no físico sem Gêmeo Digital; rastro imutável; anti-brick | SIL→HIL antes do metal; Event Sourcing; OTA dual-bank com rollback |
+| P-11 | Nada no físico sem Gêmeo Digital; rastro imutável; anti-brick | SIL→HIL antes do metal; Event Sourcing; OTA dual-bank com rollback; soberania do software sobre o silício (CAPEX por carga) e custódia criptográfica anti-extravio |
 | P-12 | Externo entra por fronteira única e isolada | API Gateway (alfândega) + Anti-Corruption Layer; blast radius isolado por escopo societário |
-| P-13 | Framework se auto-refuta: critério de morte + red team interno em cadência | R6 (critério de morte pré-registrado) por princípio; red team adversarial versionado |
+| P-13 | Framework se auto-refuta: critério de morte + red team interno em cadência | critério de morte pré-registrado por princípio; red team adversarial versionado |
 | P-14 | Conhecimento vive na organização; documentação executável como gate | SPEC/ADR versionadas; contradizer doc vigente = não-conformidade barrada |
 
 ## As 5 capacidades transversais
@@ -60,10 +61,10 @@ Um terceiro adota os **princípios** sem herdar a minha implementação. É a di
 ## Decisões de arquitetura que valem destacar
 
 - **Operação-sob-ruptura como invariante de CI** (não só chaos pontual): o breakdown injeta defeito e mede captura, a cada release.
-- **Gêmeo Digital para validar sem dano**: experimento de controle roda em réplica; só um braço toca o mundo real.
+- **Ambiente Sombra (*Shadowing*) para validar sem dano**: experimento de controle roda em réplica determinística (ex.: homologação SEFAZ); só um braço toca o mundo real — reservando o termo *Gêmeo Digital* exclusivamente para o horizonte ciber-físico (P-11).
 - **IA adversária em regimes**: decisão estrutural → gate; volume → IA×IA independente; semântico-crítico → humano com IA assessora. O binário "sugere/decide" é um espectro de 5 regimes.
-- **EVELYN é copiloto preditivo, não muleta**: Plano de Controle. Se cai, o preventido assume. Zero-Trust aplicado à própria IA (nada é 100% confiável, nem a IA).
+- **Inteligência Preditiva (C-04 — na implementação de referência, EVELYN) é copiloto, não muleta**: Plano de Controle. Se cai, o que foi previsto assume. Zero-Trust aplicado à própria IA (nada é 100% confiável, nem a IA).
 
 ---
 
-*Gustavo Vianna · ZenithCode OS · Framework V6 · detalhamento completo em `../01_PRINCIPIOS.md`*
+*Gustavo Vianna · ZenithCode OS · Framework V6.10 · detalhamento completo em `../Z2A.md`*

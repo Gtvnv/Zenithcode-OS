@@ -11,6 +11,13 @@ O versionamento segue a política própria do framework — **SemVer Constitucio
 
 > As entradas de V2.5 a V4.1 abaixo foram **reconstruídas a partir do próprio acervo** (que é anterior a este repositório). A partir de **2026-09-28** (publicação no GitHub), o histórico do git passa a ser a fonte de verdade.
 
+## [6.10] — patch · "soberania sobre o silício, trinca de guildas e blindagem acadêmica"
+Fechamento de pontas em hardware ciber-físico, cultura analítica e rigor metodológico da proposta acadêmica (MPCOMP/ITA), mantendo intactas as 14 leis-mãe.
+- **Soberania do software sobre o silício e custódia anti-extravio (C-P11.3 e C-P11.4).** Formaliza que o CAPEX de hardware só se justifica pela carga comprovada do software (P-06), que o software audita o hardware — nunca mutilando segurança para caber em peça fraca — e que ativos críticos operam sob custódia criptográfica com contenção local de extravio. Fronteira explícita com P-09: custódia de ativo, nunca vigilância do operador.
+- **Reinserção da guilda N.O.V.A.** (*Núcleo de Observação e Validação Analítica*) na Parte VII e no Glossário, fechando o tripé de guildas com E.L.O.S. e A.R.C.O., com âncoras funcionais neutras em `C-P10.2` (validação independente de valor) e `C-P13.3` (auditoria empírica de emendas).
+- **4ª rodada de Red Team acadêmico (`02_ACADEMICO.md`).** Separação estrita entre *Ambiente Sombra / Shadowing* (homologação SEFAZ) e *Gêmeo Digital* (exclusivo para P-11); justificativa do domínio fiscal por isomorfismo estrutural; desenho de *breakdown* não-tautológico (rejeições reais, mutação e tarefas cegas); controle de viés de *carryover*; e declaração explícita de fronteira do oráculo e ameaça à validade interna.
+- **Higiene documental (P-14).** Correção de drift nos documentos de apresentação (`01_COMERCIAL.md` e `03_TECNICO.md`) e alinhamento de versão no cabeçalho dos arquivos.
+
 ## [6.9] — patch · "especificidade mecânica"
 Detalhamento do *como* em três pontos onde o framework afirmava o *quê* — vindos de um red team que, no mais, atacou coisas já resolvidas nas versões 6.5–6.8 (ele leu material antigo). Mecanismo, não tutorial.
 - **Validação semântica por delta (C-P12.6).** Como um portão determinístico barra um dado sintaticamente perfeito mas semanticamente absurdo: comparando contra um **envelope histórico validado** (banda/delta), não por inferência. Ex.: frete de 0,10 para 2 toneladas viola a banda → fallback. No físico (P-11), o Gêmeo Digital barra `set_speed=max` contra o limite térmico contratado. Pura comparação matemática.

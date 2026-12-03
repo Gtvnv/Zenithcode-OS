@@ -1,6 +1,6 @@
 ---
 documento: Z2A — O Framework Completo (documento único e canônico)
-versao: V6.0
+versao: V6.10
 status: a "main" — tudo sobre o framework Z2A em um só lugar
 autor_voz: Gustavo Vianna (GV)
 natureza: documento único, autossuficiente. Framework puro — sem tese acadêmica, sem produto, sem referências a outros arquivos. Quem lê isto entende o Z2A inteiro.
@@ -390,13 +390,12 @@ As 14 leis são a constituição auditável do Z2A. A ordem é autoridade: as tr
 
 **Invariantes complementares.**
 - **C-P10.1** — Sucesso é resultado de negócio, não ausência de erro.
-- **C-P10.2** — Toda funcionalidade declara uma métrica-norte e é rastreada no mercado real.
+- **C-P10.2** — Toda funcionalidade declara uma métrica-norte e é rastreada no mercado real sob observação analítica independente — quem propõe a hipótese não é o único a auditar se ela se provou (âncora da guilda de validação analítica, Parte VII).
 - **C-P10.3** — Ausência de impacto **abre revisão de descontinuação** (ordem de remoção sinalizada, submetida à validação humana de P-07; gatilho = ausência de valor, não falência técnica).
 - **C-P10.4** — Ferramenta interna madura vira produto autônomo com P&L próprio — só se externaliza o que *provou* valor de negócio.
-
 - **C-P10.5** — A falha de **hipótese de mercado** não é falha de **engenharia**. Quando um código tecnicamente íntegro (passou nos portões, não derrubou a infra, manteve o Error Budget de P-05) não gera o resultado de negócio, isso recai sobre a hipótese de produto — **não** sobre a reputação de quem o construiu. A descontinuação resultante é graciosa (C-P10.3) e, mais que isso, a **remoção limpa do código refutado é recompensada** (ver C-P06.6): deletar bem o que o mercado rejeitou gera valor, em vez de manchar histórico. Isso impede que a busca por resultado (P-10) vire medo e fuga de inovação, preservando o blameless (P-03) e a proteção da pessoa (P-09).
 
-> **Honestidade de atribuição.** Dizer que uma feature moveu uma métrica é um problema de causalidade (correlação ≠ causa). Por isso a descontinuação passa por **revisão humana auditada**, não por gatilho automático. O Teste do Apagão é a exceção auto-atribuível, porque é determinístico.
+> **Honestidade de atribuição.** Dizer que uma feature moveu uma métrica é um problema de causalidade (correlação ≠ causa). Por isso a descontinuação passa por **revisão humana auditada** sustentada por análise independente, não por gatilho automático. O Teste do Apagão é a exceção auto-atribuível, porque é determinístico.
 
 **Origem.** A lei do sucesso como resultado de negócio (o mercado no kernel) + a externalização de ferramenta madura. Par com P-08 na inversão "negócio no centro, humano como substrato".
 
@@ -406,15 +405,19 @@ As 14 leis são a constituição auditável do Z2A. A ordem é autoridade: as tr
 
 **Frase normativa (Lei).** Nenhum código controla o mundo físico sem ter sido validado contra um **Gêmeo Digital** vivo; todo ativo físico tem identidade criptográfica e um rastro imutável ponta a ponta; e nenhum dispositivo vira "tijolo" — toda atualização é reversível.
 
-**Critério observável.** Código que comanda um atuador passa por simulação (primeiro no software, depois com hardware no circuito) antes do metal; a divergência entre o gêmeo digital e o hardware real fica dentro de uma banda medida (o gêmeo "envelhece" com a telemetria real); proporção de ativos com histórico reconstruível ponta a ponta medida por auditoria do rastro de eventos; taxa de eventos perdidos offline (uma fila de saída garante a entrega); dispositivos recuperados pelo anti-brick vs. os bricados.
+**Critério observável.** Código que comanda um atuador passa por simulação (primeiro no software, depois com hardware no circuito) antes do metal; a divergência entre o gêmeo digital e o hardware real fica dentro de uma banda medida (o gêmeo "envelhece" com a telemetria real); proporção de ativos com histórico reconstruível ponta a ponta medida por auditoria do rastro de eventos; taxa de eventos perdidos offline (uma fila de saída garante a entrega); dispositivos recuperados pelo anti-brick vs. os bricados; todo investimento em hardware (CAPEX) tem justificativa rastreável no perfil de carga do software, com **zero** casos de requisito de segurança ou missão crítica mutilado para caber em peça subdimensionada; e simulações de extravio ou violação física disparam contenção determinística sem vazamento de dado ou chave.
 
-**Nota explicativa (o porquê).** Neutraliza a negligência metodológica ciber-física (o caso Therac-25), os ataques de supply chain na dimensão física (firmware comprometido, "brick" em escala) e os passivos irreversíveis por falta de rastreabilidade.
+**Nota explicativa (o porquê).** Neutraliza a negligência metodológica ciber-física (o caso Therac-25), os ataques de supply chain na dimensão física (firmware comprometido, "brick" em escala), o desperdício de capital em silício superdimensionado (*over-provisioning*), a sabotagem silenciosa de requisitos de segurança para caber em hardware fraco, e os passivos irreversíveis por falta de rastreabilidade ou extravio físico de ativos.
 
 **Invariantes complementares.**
 - **C-P11.1** — A simulação contra o Gêmeo Digital precede o metal; o gêmeo envelhece pela telemetria; anti-brick + Zero-Trust na borda.
 - **C-P11.2** — Rastro imutável (event sourcing); identidade criptográfica por ativo; comunicação Zero-Trust entre máquinas, resiliente a offline (fila de saída).
+- **C-P11.3** — Soberania do requisito sobre o silício (auditoria de cima para baixo): o hardware é meio de execução, nunca fim — seu investimento (CAPEX) só se justifica pela demanda operacional e de criticidade comprovada pelo software (cruza com P-06). O software audita continuamente a saúde do hardware (performance, degradação, integridade), **nunca o contrário**: em funções de segurança ou missão crítica, é proibido capar criptografia, suprimir logs de auditoria ou relaxar portões determinísticos para caber em peça fraca. Otimizar eficiência é dever de engenharia; se o silício não sustenta a Lei, troca-se o silício.
+- **C-P11.4** — Custódia criptográfica e contenção de extravio: todo ativo físico crítico opera sob vínculo criptográfico entre hardware, software e identidade do operador autorizado (estendendo P-02 e C-P11.2). Tentativas de violação física, extravio ou execução fora de contexto disparam contenção local determinística (bloqueio, revogação de chaves ou *wipe*), impedindo vazamento de dados ou propriedade intelectual.
 
-**Origem.** A lei do mundo físico (fusão dos dois territórios físicos: o metal/gêmeo e o rastro/supply física). O Zero-Trust na borda alimenta a Cadeia de Confiança (C-03).
+> **Fronteira com a ética de medição (liga P-11 a P-09).** O vínculo de identidade em `C-P11.4` é estritamente **cadeia de custódia do ativo** — registra quem detém a posse autorizada e a responsabilidade técnica sobre aquela peça física para fins de Zero-Trust e contenção de extravio. Nunca se estende a rastreamento de rotina, localização pessoal ou vigilância comportamental do operador; o alvo da telemetria continua sendo o artefato físico, jamais a pessoa.
+
+**Origem.** A lei do mundo físico (fusão dos dois territórios físicos: o metal/gêmeo e o rastro/supply física). O Zero-Trust na borda alimenta a Cadeia de Confiança (C-03); `C-P11.3` e `C-P11.4` formalizam a soberania do software sobre o silício e a custódia anti-extravio, cruzando P-06, P-02 e P-09.
 
 ---
 
@@ -452,7 +455,7 @@ As 14 leis são a constituição auditável do Z2A. A ordem é autoridade: as tr
 **Invariantes complementares.**
 - **C-P13.1** — Critério de morte por princípio, falseável e versionado.
 - **C-P13.2** — Red team adversarial em cadência (um relatório datado é a instância-semente do rito).
-- **C-P13.3** — Toda emenda constitucional cita evidência empírica, não preferência estética.
+- **C-P13.3** — Toda emenda constitucional cita evidência empírica, não preferência estética — lastreada por observação analítica independente que audita a razão "erro de implementação × erro do princípio" (âncora da guilda de validação analítica, Parte VII).
 - **C-P13.4** — A auto-refutação **NÃO** se aplica ao artefato certificado em operação — só ao framework.
 
 > **A resolução evolução × estabilidade, por camada:** *"congelo o sistema que já está certificado e em operação; não congelo a crença de que o framework está certo."* O artefato certificado congela de propósito (recertificar custa caro); a doutrina se questiona sempre. O versionamento constitucional mantém versões antigas válidas para o que foi certificado sob elas. Os dois não competem — operam em camadas diferentes.
@@ -586,6 +589,7 @@ O Z2A carrega um vocabulário de identidade que **não é "como"** — é identi
 **As guildas:**
 - **E.L.O.S.** — *Esquadrão de Liderança e Orientação de Sistemas.* Conecta pessoas, resolve gargalos de comunicação e garante que o tecido sociotécnico (cultura, mentoria) não se rompa sob pressão.
 - **A.R.C.O.** — *Arquitetura, Regras e Controle Operacional.* Guardiã do design de software: dita os padrões de Clean Architecture, traça os Bounded Contexts e veta acoplamentos tóxicos.
+- **N.O.V.A.** — *Núcleo de Observação e Validação Analítica.* A guilda do ceticismo baseado em evidência: garante que hipóteses de negócio tenham métrica-norte verificável (P-10), alimenta a auto-refutação do framework com dados empíricos (P-13) e traduz fricção do artefato e sinais de mercado em evidência para a engenharia, blindando o time contra decisões por achismo.
 
 **Os ritos e mecanismos:**
 - **F.O.R.J.A.** — *Frente de Operações, Resiliência e Julgamento Arquitetural.* O ambiente de estresse onde o código ou processo é testado até a quebra (Forja Sintética com IA ou Forja Adversarial humana) antes de virar padrão.
@@ -666,6 +670,7 @@ Consulta de uma linha. Os conceitos estão explicados em contexto nas partes ind
 | **ORION** | Operador de Resiliência, Integração e Observabilidade de Nível | A trilha de gestão (ortogonal ao LEVEL). |
 | **ELOS** | Esquadrão de Liderança e Orientação de Sistemas | Guilda: pessoas, comunicação, tecido sociotécnico. |
 | **ARCO** | Arquitetura, Regras e Controle Operacional | Guilda: guardiã do design de software. |
+| **NOVA** | Núcleo de Observação e Validação Analítica | Guilda: ceticismo analítico, validação de valor (P-10) e evidência empírica (P-13). |
 | **FORJA** | Frente de Operações, Resiliência e Julgamento Arquitetural | O ambiente de estresse até a quebra (antes de virar padrão). |
 | **BREAK** | Bloqueio de Risco e Estancamento de Arquitetura Kernel | O Andon Cord / Circuit Breaker humano de emergência. |
 | **Apoptose** | — | Morte programada de código obsoleto. |

@@ -1,13 +1,13 @@
 ---
 documento: ZenithCode OS — Apresentação
-versao: V6 (documento de vitrine)
+versao: V6.10 (documento de vitrine)
 autor: Gustavo Vianna
 natureza: documento único de apresentação do trabalho — do essencial ao detalhe
 ---
 
 # 🌌 ZenithCode OS
 
-### Governança determinística de IA no desenvolvimento de software
+### Governança determinística de IA em sistemas críticos
 
 > *"A IA sugere; a regra decide."*
 
@@ -15,7 +15,7 @@ natureza: documento único de apresentação do trabalho — do essencial ao det
 
 ## Em uma frase
 
-O ZenithCode OS é um **framework** que organiza como uma empresa de tecnologia usa inteligência artificial para escrever software **sem perder o controle da qualidade** — tratando a IA como um copiloto que acelera, nunca como o piloto que decide sozinho.
+O ZenithCode OS é um **framework** que organiza como uma empresa usa inteligência artificial para construir e operar sistemas **sem perder o controle da qualidade** — tratando a IA como um copiloto que acelera, nunca como o piloto que decide sozinho. O software é o exemplo mais visível, mas a mesma regra vale para o sistema inteiro: código, hardware e processos críticos.
 
 ---
 
@@ -74,7 +74,7 @@ Cada princípio é uma **lei verificável** — dá para auditar "cumpre ou não
 | P-08 | Carga de trabalho das pessoas se mede como engenharia; promoção é por evidência. |
 | P-09 | Mede-se o trabalho (o artefato), **nunca** a pessoa. O dado conserta o sistema, jamais pune. |
 | P-10 | Sucesso é mover a métrica de negócio, não só "rodar sem erro". |
-| P-11 | Nada toca o mundo físico sem simulação prévia; tudo tem rastro. |
+| P-11 | Nada toca o mundo físico sem simulação prévia; tudo tem rastro, custódia e hardware subordinado ao requisito. |
 | P-12 | O mundo externo entra por uma porta controlada, nunca direto no núcleo. |
 | P-13 | O próprio framework se auto-questiona: tem critério para morrer e passa por ataque interno. |
 | P-14 | Conhecimento vive na organização, não nas cabeças: tudo documentado, e a documentação vale como regra. |
@@ -129,4 +129,4 @@ A resposta dele: a IA acelera, a regra decide, o humano importa, e o negócio so
 
 ---
 
-*Gustavo Vianna · ZenithCode OS · Framework V6*
+*Gustavo Vianna · ZenithCode OS · Framework V6.10*
