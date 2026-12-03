@@ -13,7 +13,7 @@
 O **Z2A** é um framework de **governança de engenharia** para contextos de missão crítica. Ele não governa a infraestrutura nem certifica o produto — governa **como** um sistema é decidido, auditado e evoluído, com a IA subordinada a regras determinísticas. Mais **TOGAF que ISO**: dá método, linguagem e estrutura de autoridade, sem emitir selo de conformidade.
 
 > 📖 **Este README é a porta de entrada.** O framework completo — visão, gramática, kernel, as 14 leis com todos os campos, as 5 capacidades, a cultura e o glossário — vive num documento único e autossuficiente:
-> ### **→ [`_FRAMEWORK_V6/Z2A.md`](_FRAMEWORK_V6/Z2A.md)**
+> ### **→ [`FRAMEWORK_V6.10/Z2A.md`](FRAMEWORK_V6.10/Z2A.md)**
 
 ---
 
@@ -21,7 +21,7 @@ O **Z2A** é um framework de **governança de engenharia** para contextos de mis
 
 A IA entra como copiloto que **sugere** (uma linha de código, um comando a um atuador, um passo de processo); uma **regra determinística** decide o que entra; e nada sobe sem passar pelo **Teste do Apagão** — a prova de que o sistema opera sem IA e sobrevive à ruptura.
 
-![A tese em um fluxo: a IA sugere, a regra decide](_FRAMEWORK_V6/assets/01-tese-fluxo.png)
+![A tese em um fluxo: a IA sugere, a regra decide](FRAMEWORK_V6.10/assets/01-tese-fluxo.png)
 
 ---
 
@@ -47,9 +47,9 @@ O Z2A nasceu da **Engenharia de Sistemas** (visão holística: software + hardwa
 
 ## As 14 leis (síntese)
 
-A constituição auditável. Cada lei tem, no [`Z2A.md`](_FRAMEWORK_V6/Z2A.md), frase normativa, critério observável, a patologia que cura, invariantes complementares e origem.
+A constituição auditável. Cada lei tem, no [`Z2A.md`](FRAMEWORK_V6.10/Z2A.md), frase normativa, critério observável, a patologia que cura, invariantes complementares e origem.
 
-![Os 14 princípios agrupados nas 5 capacidades](_FRAMEWORK_V6/assets/02-principios-capacidades.png)
+![Os 14 princípios agrupados nas 5 capacidades](FRAMEWORK_V6.10/assets/02-principios-capacidades.png)
 
 | # | A Lei em uma linha |
 |---|---|
@@ -78,9 +78,9 @@ Sobre elas, **5 capacidades transversais** empacotam a prática (Economia de Inc
 
 **Comportamento** (como as leis atuam a cada mudança) e **adoção** (a ordem em que um time as implanta, incluindo o Modo Bootstrap para começar pequeno):
 
-![Roadmap de comportamento](_FRAMEWORK_V6/assets/04-roadmap-comportamento.png)
+![Roadmap de comportamento](FRAMEWORK_V6.10/assets/04-roadmap-comportamento.png)
 
-![Roadmap de adoção](_FRAMEWORK_V6/assets/05-roadmap-adocao.png)
+![Roadmap de adoção](FRAMEWORK_V6.10/assets/05-roadmap-adocao.png)
 
 ---
 
@@ -127,8 +127,8 @@ assert blackout_test(billing_flow) is True           # P-01, Eixo 1
 
 | Arquivo | O que é |
 |---|---|
-| **[`_FRAMEWORK_V6/Z2A.md`](_FRAMEWORK_V6/Z2A.md)** | **A fonte única** — o framework completo, autossuficiente, com sumário e glossário. |
-| [`_FRAMEWORK_V6/APRESENTACAO/`](_FRAMEWORK_V6/APRESENTACAO) | Versões por público (comercial, acadêmico, técnico), diagramas e roadmaps. |
+| **[`FRAMEWORK_V6.10/Z2A.md`](FRAMEWORK_V6.10/Z2A.md)** | **A fonte única** — o framework completo, autossuficiente, com sumário e glossário. |
+| [`FRAMEWORK_V6.10/APRESENTACAO/`](FRAMEWORK_V6.10/APRESENTACAO) | Versões por público (comercial, acadêmico, técnico), diagramas e roadmaps. |
 | [`CHANGELOG.md`](CHANGELOG.md) | O histórico de versões (política SemVer Constitucional). |
 
 ---
